@@ -9,6 +9,8 @@ Pictures of the 1st prototype of the image weaving, before and after it slides:
 ![before](https://lh6.googleusercontent.com/-nMuGdMKUevU/Ty0L2zyZOpI/AAAAAAAAEwQ/0fLFhfCZFJ4/s576/IMG_20120202_162323.jpg)
 ![after](https://lh5.googleusercontent.com/-dUxpiCP6nf0/Ty0L2Q4C-6I/AAAAAAAAEx8/jTWUNMDCiRA/s576/IMG_20120202_162145.jpg)
 
-### 2) StopMotion
+### 2) Fusion project
+### 3) Lasers project 
+### 3) StopMotion project
 
 To be continued...
