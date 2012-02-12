@@ -2,6 +2,8 @@ Welcome to the RitaDagaz wiki, it's aimed to explain and illustrate the idea of 
 
 ### 1) Resbala project
 
+First of all, here is a [schema of the principle](https://docs.google.com/viewer?url=https://github.com/honnet/RitaDagaz/blob/master/resbala/resbala.pdf?raw=true) of this project.
+
 Video of the 1st test of the sonar controlling the motor: [http://www.youtube.com/embed/_9iuJZw8SQM](http://www.youtube.com/embed/_9iuJZw8SQM)
 
 Pictures of the 1st prototype of the image weaving, before and after it slides:
