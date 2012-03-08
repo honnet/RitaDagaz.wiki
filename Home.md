@@ -1,33 +1,37 @@
 Welcome to the RitaDagaz wiki, it's aimed to explain and illustrate the idea of different projects.
 
+
 ### 1) Resbala project
 
-First of all, here is a [schema of the principle](https://docs.google.com/viewer?url=https://github.com/honnet/RitaDagaz/blob/master/resbala/resbala.pdf?raw=true) of this project. The idea was to be able to slide the horizontal bands of the photo depending on the distance of the visitor, but we finally decided to slide the vertical bands.
+The idea was to be able to slide the horizontal bands of the photo depending on the distance of the visitor, but we finally decided to slide the vertical bands.
 
-...here is a [video of the 1st test](http://www.youtube.com/embed/_9iuJZw8SQM) of the sonar controlling the motor.
+* Here is the code: [github.com/honnet/RitaDagaz/tree/master/resbala](https://github.com/honnet/RitaDagaz/tree/master/resbala)
 
-...and here are pictures of the 1st prototype of the image weaving, before and after it slides:
+* Here is a **schema** of the [design concept](https://docs.google.com/viewer?url=https://github.com/honnet/RitaDagaz/blob/master/resbala/resbala.pdf?raw=true) of this project.
 
-![before](https://lh6.googleusercontent.com/-nMuGdMKUevU/Ty0L2zyZOpI/AAAAAAAAEwQ/0fLFhfCZFJ4/s576/IMG_20120202_162323.jpg)
-![after](https://lh5.googleusercontent.com/-dUxpiCP6nf0/Ty0L2Q4C-6I/AAAAAAAAEx8/jTWUNMDCiRA/s576/IMG_20120202_162145.jpg)
+* Here is a **video** of the [1st "electrical" test](http://youtu.be/_9iuJZw8SQM) of the sonar controlling the motor.
+
+* Here is a **video** of the [1st "mecanical" test](http://youtu.be/qCpoB4pOIJo) of the Resbala bands sliding.
+
+* While the video is loading, here is a picture of the 1st Resbala prototype:
+![1st Resbala prototype](https://lh4.googleusercontent.com/-dtPBNoIVCO0/TztFNCRosgI/AAAAAAAAE48/_zk1-Nxd4zo/s512/IMG_20120209_170112.jpg)
 
 
 ### 2) Fusion project
 
-The idea is to show, like in a Making-off, the composition of a piece of art. Basically, it's a superposition of 2 pictures and our interactive dispositive allow to separate these pictures in function of the distance of the visitor.
+The idea is to show, like in a Making-off, the one of Rita Dagaz masterpiece composition. Basically, it's a superposition of 2 pictures and our interactive system allow to separate these pictures.
 
-Example of a picture : 
+* Here is the code: [github.com/honnet/RitaDagaz/tree/master/fusion](https://github.com/honnet/RitaDagaz/tree/master/fusion)
+
+* A web version of this project is available here : [blog.honnet.eu/fusion](http://blog.honnet.eu/fusion)
+
+* While this applet is loading, here is the original picture :
 ![Check ritadagaz.com](http://payload4.cargocollective.com/1/1/50043/2384747/el%20flaco1_905.jpg)
 
 
-### 3) Lasers project 
+### 3) StopMotion project
 
-The principle of this project is to let visitors play with several lasers and trigger sounds depending on the zone of the picture pointed.
-
-
-### 4) StopMotion project
-
-The principle of this project is to give an overview of the design steps that were needed to conceive the Resbala project. The stop motion is an annimation of pictures taken as the conception proceeds, the speed of this animation depends on the distance of the visitor.
+The principle of this project is to give an overview of the design steps that were needed to conceive the Resbala project. The stop motion is an animation of pictures taken at its conception and to see them, you must accept a triple interaction: A synchronisation is needed between you, the machine and another visitor.
 
 
 To be continued...
