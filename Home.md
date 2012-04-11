@@ -7,7 +7,7 @@ The idea was to be able to slide the horizontal bands of the photo depending on 
 
 * Here is the code: [github.com/honnet/RitaDagaz/tree/master/resbala](https://github.com/honnet/RitaDagaz/tree/master/resbala)
 
-* Here is a **schema** of the [design concept](https://docs.google.com/viewer?url=https://github.com/honnet/RitaDagaz/blob/master/resbala/resbala.pdf?raw=true) of this project.
+* Here is a **schema** of the [design concept](https://github.com/honnet/RitaDagaz/blob/master/resbala/resbala.pdf) of this project.
 
 * Here is a **video** of the [1st "electrical" test](http://youtu.be/_9iuJZw8SQM) of the sonar controlling the motor.
 
