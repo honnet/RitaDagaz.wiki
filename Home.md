@@ -26,8 +26,12 @@ The idea is to show, like in a Making-off, the one of Rita Dagaz masterpiece com
 * A web version of this project is available here : [blog.honnet.eu/fusion](http://blog.honnet.eu/fusion)
 
 * While this applet is loading, here is the original picture :
-![Check ritadagaz.com](http://payload4.cargocollective.com/1/1/50043/2384747/el%20flaco1_905.jpg)
+![Check ritadagaz.tumblr.com](http://payload4.cargocollective.com/1/1/50043/2384747/el%20flaco1_905.jpg)
 
+The interactivity was originally made with a sonar sensor but we noticed that a stable control was more appropriate.
+To do so, the artist hacked the scroll wheel of a mouse (see below) and we connected it to a computer running our Processing program. 
+
+![Check ritadagaz.tumblr.com](https://raw.github.com/honnet/RitaDagaz/master/fusion/data/mouse.jpg)
 
 ### 3) StopMotion project
 
