@@ -23,8 +23,6 @@ The idea is to show, like in a Making-off, the one of Rita Dagaz masterpiece com
 
 * Here is the code: [github.com/honnet/RitaDagaz/tree/master/fusion](https://github.com/honnet/RitaDagaz/tree/master/fusion)
 
-* A web version of this project is available here : [blog.honnet.eu/fusion](http://blog.honnet.eu/fusion)
-
 * While this applet is loading, here is the original picture :
 ![Check ritadagaz.tumblr.com](http://payload4.cargocollective.com/1/1/50043/2384747/el%20flaco1_905.jpg)
 
